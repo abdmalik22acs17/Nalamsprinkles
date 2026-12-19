@@ -1,0 +1,39 @@
+{
+  "nav": { "home": "Home", "products": "Our Products", "about": "About Us", "contact": "Contact Us" },
+  "hero": {
+    "heading": "Taste the Tradition, Enjoy Every Meal.",
+    "description": "Discover homemade food powders, traditional mixes and everyday favourites, prepared with care for your family.",
+    "explore": "Explore Products",
+    "contact": "Contact Us"
+  },
+  "common": {
+    "products": "Our Products", "view": "View Details", "about": "About Us", "readMore": "Read More",
+    "share": "Share", "contact": "Contact Us", "back": "Back", "search": "Search products",
+    "clear": "Clear", "noResults": "No products found", "noResultsHint": "Try a different name or category.",
+    "ingredients": "Key Ingredients", "howToUse": "How to Use", "benefits": "Benefits",
+    "aboutProduct": "About the Product", "allergy": "Allergy Information", "storage": "Storage Instructions",
+    "related": "Related Products", "whatsapp": "Enquire on WhatsApp", "location": "Location",
+    "copy": "Link copied"
+  },
+  "why": {
+    "title": "Why Choose Us",
+    "items": [
+      { "title": "Homemade Goodness", "text": "The familiar goodness of home" },
+      { "title": "Traditional Recipes", "text": "Inspired by traditional food culture" },
+      { "title": "Carefully Selected Ingredients", "text": "Chosen with care" },
+      { "title": "Easy to Prepare", "text": "Simple for everyday use" },
+      { "title": "Made with Care", "text": "Prepared thoughtfully" },
+      { "title": "Made in Tirunelveli", "text": "Traditional flavours from Tirunelveli" }
+    ]
+  },
+  "about": {
+    "heading": "About Us",
+    "p1": "At NALAM Sprinkles, we believe that good food begins at home.",
+    "p2": "Based in Tirunelveli, Tamil Nadu, we bring traditional flavours to everyday meals through our homemade food powders, grain mixes and traditional preparations.",
+    "p3": "Our goal is to make traditional food convenient and enjoyable for modern families while preserving the familiar taste of home.",
+    "story": "Our Story", "mission": "Our Mission", "culture": "Traditional Food Culture", "made": "Made in Tirunelveli"
+  },
+  "contact": { "heading": "Contact Us", "intro": "Ask about product availability, quantities and preparation details.", "location": "Tirunelveli, Tamil Nadu, India" },
+  "notFound": { "title": "Page Not Found", "text": "The page you are looking for does not exist.", "home": "Go to Home" },
+  "footer": { "tagline": "Eat Healthy... Live Healthy...", "tamilTagline": "இல்லத்தின் இனிய சுவை", "quick": "Quick Links", "categories": "Categories" }
+}

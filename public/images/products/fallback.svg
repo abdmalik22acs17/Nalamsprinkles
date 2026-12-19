@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#fff9ea"/>
+  <circle cx="400" cy="390" r="220" fill="#e8f3e5"/>
+  <ellipse cx="400" cx1="400" cy="390" rx="155" ry="155" fill="#754426"/>
+  <ellipse cx="400" cy="390" rx="118" ry="118" fill="#d8a53a"/>
+  <path d="M400 214c-20 92-20 260 0 352M280 390h240" stroke="#174d2b" stroke-width="18" stroke-linecap="round" opacity=".7"/>
+  <path d="M400 210c80-40 150 10 155 84-70 16-130-12-155-84ZM400 210c-80-40-150 10-155 84 70 16 130-12 155-84Z" fill="#4c8b36"/>
+  <text x="400" y="700" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#174d2b">NALAM SPRINKLES</text>
+</svg>
