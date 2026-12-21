@@ -11,6 +11,7 @@ import ProductQRCode from '../components/products/ProductQRCode'
 import { getWhatsAppUrl } from '../utils/whatsapp'
 import { readStringList, writeStringList } from '../utils/storage'
 import { siteConfig } from '../config/siteConfig'
+import ContactNumbers from '../components/common/ContactNumbers'
 
 export default function ProductDetailsPage() {
   const { slug } = useParams()
@@ -108,6 +109,7 @@ export default function ProductDetailsPage() {
                 <button type="button" className="button secondary" onClick={share}><Share2 size={18} />{t('common.share')}</button>
                 <button type="button" className="button secondary" onClick={copyLink}><Copy size={18} />{lang === 'ta' ? 'இணைப்பை நகலெடு' : 'Copy link'}</button>
               </div>
+              <ContactNumbers className="product-contact-numbers" />
               <ProductQRCode slug={product.slug} />
             </div>
           </div>

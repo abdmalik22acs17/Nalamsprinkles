@@ -1,10 +1,11 @@
-import { Globe, Mail, MapPin, Phone } from 'lucide-react'
+import { Globe, Mail, MapPin } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { siteConfig } from '../../config/siteConfig'
 import { categories } from '../../data/categories'
 import BrandLogo from './BrandLogo'
+import ContactNumbers from './ContactNumbers'
 
 export default function Footer() {
   const { t, i18n } = useTranslation()
@@ -30,7 +31,7 @@ export default function Footer() {
         <div>
           <h3>{t('common.location')}</h3>
           <p className="footer-contact"><MapPin size={18} />{siteConfig.location}</p>
-          {siteConfig.phone && <a className="footer-contact" href={`tel:${siteConfig.phone}`}><Phone size={18} />{siteConfig.phone}</a>}
+          <ContactNumbers className="footer-contact-numbers" />
           {siteConfig.email && <a className="footer-contact" href={`mailto:${siteConfig.email}`}><Mail size={18} />{siteConfig.email}</a>}
           {siteConfig.instagram && <a className="footer-contact" href={siteConfig.instagram} target="_blank" rel="noreferrer"><Globe size={18} />Instagram</a>}
         </div>

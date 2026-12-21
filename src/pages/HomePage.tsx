@@ -6,6 +6,8 @@ import ProductGrid from '../components/products/ProductGrid'
 import { products } from '../data/products'
 import { readStringList } from '../utils/storage'
 import { faqItems } from '../data/faq'
+import BrandLogo from '../components/common/BrandLogo'
+import ContactNumbers from '../components/common/ContactNumbers'
 
 const icons = [Home, Leaf, ChefHat, CookingPot, HeartHandshake, MapPin]
 
@@ -28,6 +30,9 @@ export default function HomePage() {
               <button type="button" className="button primary" onClick={scrollToProducts}>{t('hero.explore')}</button>
               <Link className="button secondary" to="/contact">{t('hero.contact')}</Link>
             </div>
+          </div>
+          <div className="hero-logo-frame">
+            <BrandLogo className="hero-logo" />
           </div>
         </div>
       </section>
@@ -56,7 +61,7 @@ export default function HomePage() {
       </section>
       {faqItems.length > 0 && <section className="section faq-section"><div className="container faq-container"><div className="section-heading"><span>FAQ</span><h2>{lang === 'ta' ? 'அடிக்கடி கேட்கப்படும் கேள்விகள்' : 'Frequently Asked Questions'}</h2></div>{faqItems.map((item) => <details className="faq-item" key={item.question.en}><summary>{item.question[lang]}</summary><p>{item.answer[lang]}</p></details>)}</div></section>}
       <section className="section contact-preview">
-        <div className="container contact-banner"><div><span className="eyebrow">{t('contact.heading')}</span><h2>{t('contact.location')}</h2></div><Link className="button secondary" to="/contact">{t('common.contact')}</Link></div>
+        <div className="container contact-banner"><div><span className="eyebrow">{t('contact.heading')}</span><h2>{t('contact.location')}</h2><ContactNumbers className="home-contact-numbers" /></div><Link className="button secondary" to="/contact">{t('common.contact')}</Link></div>
       </section>
     </>
   )

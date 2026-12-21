@@ -46,6 +46,13 @@ main { flex: 1; }
 .nav-link:hover::after, .nav-link.active::after { right: 0; }
 .nav-link.active { color: var(--primary); }
 .header-actions { display: flex; align-items: center; gap: 10px; }
+.contact-number-list { display: grid; gap: 6px; }
+.contact-number-list a { display: flex; align-items: center; gap: 7px; color: inherit; text-decoration: none; }
+.contact-number-list a:hover { text-decoration: underline; }
+.header-contact-numbers { flex: 0 0 160px; min-width: 160px; grid-template-columns: minmax(0, 1fr); gap: 5px; font-size: 10px; line-height: 1.25; white-space: nowrap; }
+.header-contact-numbers a { flex-wrap: nowrap; white-space: nowrap; }
+.header-contact-numbers svg { flex: 0 0 auto; }
+.mobile-contact-numbers { display: none; }
 .language-switcher { display: flex; align-items: center; gap: 5px; border: 1px solid rgba(23,77,43,.14); border-radius: 999px; padding: 5px 8px; background: var(--cream); }
 .language-switcher button { border: 0; background: transparent; color: var(--text); cursor: pointer; padding: 5px 3px; font-size: 12px; }
 .language-switcher button.active { color: var(--primary); font-weight: 700; }
@@ -55,11 +62,13 @@ main { flex: 1; }
 .mobile-nav { display: none; }
 
 .hero { min-height: 520px; display: flex; align-items: center; overflow: hidden; background: radial-gradient(circle at 82% 40%, rgba(216,165,58,.16), transparent 24%), linear-gradient(135deg, #fffdf4 0%, #eef6e9 100%); border-bottom: 1px solid rgba(23,77,43,.07); }
-.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; min-height: 520px; }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; min-height: 520px; }
 .hero-copy { max-width: 590px; z-index: 2; }
 .hero h1 { margin: 14px 0 18px; max-width: 620px; font-size: clamp(38px, 5vw, 66px); line-height: 1.08; color: var(--primary); letter-spacing: -.04em; }
 .hero-copy p { max-width: 560px; font-size: 17px; line-height: 1.75; }
 .hero-actions { display: flex; gap: 12px; margin-top: 28px; }
+.hero-logo-frame { width: clamp(300px, 32vw, 390px); aspect-ratio: 1; justify-self: center; display: grid; place-items: center; border: 2px solid rgba(76,139,54,.55); border-radius: 50%; background: rgba(255,249,234,.42); box-shadow: 0 12px 36px rgba(23,77,43,.12), inset 0 0 0 5px rgba(216,165,58,.28); }
+.hero-logo { display: block; width: 86%; height: 86%; object-fit: contain; }
 
 .section-heading { text-align: center; margin-bottom: 34px; }
 .section-heading span { color: var(--gold); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
@@ -96,6 +105,10 @@ main { flex: 1; }
 .contact-preview { padding-top: 30px; background: white; }
 .contact-banner { min-height: 180px; border-radius: 24px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: space-between; padding: 38px 44px; }
 .contact-banner h2 { margin: 8px 0 0; }
+.home-contact-numbers { margin-top: 16px; }
+.home-contact-numbers a { color: white; }
+.about-contact-numbers, .product-contact-numbers { margin-top: 18px; }
+.page-contact-numbers { grid-column: 1 / -1; }
 
 .page-header { background: linear-gradient(135deg, var(--primary), #27663b); color: white; padding: 56px 0; }
 .page-header span { color: #f1ce7a; font-weight: 700; letter-spacing: .12em; }
@@ -158,7 +171,12 @@ main { flex: 1; }
 .site-footer a, .footer-contact { display: flex; align-items: center; gap: 7px; margin: 8px 0; font-size: 13px; }
 .site-footer p { font-size: 13px; }
 .copyright { margin-top: 38px; border-top: 1px solid rgba(255,255,255,.12); padding-top: 18px; text-align: center; color: rgba(255,255,255,.7); font-size: 12px; }
-.floating-whatsapp { position: fixed; z-index: 45; right: 18px; bottom: 18px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: white; box-shadow: 0 10px 26px rgba(0,0,0,.22); }
+.floating-whatsapp { position: fixed; z-index: 45; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: #25D366; color: white; box-shadow: 0 10px 26px rgba(0,0,0,.22); transition: transform .2s ease, box-shadow .2s ease; }
+.floating-whatsapp:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 14px 30px rgba(0,0,0,.26); }
+.floating-whatsapp:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.floating-whatsapp svg { width: 31px; height: 31px; }
+.floating-whatsapp-tooltip { position: absolute; right: calc(100% + 10px); padding: 8px 11px; border-radius: 8px; background: #174d2b; color: white; white-space: nowrap; font-size: 12px; opacity: 0; pointer-events: none; transform: translateX(4px); transition: opacity .2s ease, transform .2s ease; }
+.floating-whatsapp:hover .floating-whatsapp-tooltip, .floating-whatsapp:focus-visible .floating-whatsapp-tooltip { opacity: 1; transform: translateX(0); }
 .back-to-top { position: fixed; z-index: 44; right: 21px; bottom: 82px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--primary); color: white; display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow); }
 .not-found { min-height: 65vh; display: grid; place-items: center; text-align: center; }
 .not-found span { font-size: 100px; line-height: 1; color: var(--gold); font-weight: 700; }
@@ -185,8 +203,11 @@ main { flex: 1; }
   .brand-logo { width: 80px; height: 58px; }
   .brand-logo img { width: 80px; height: 58px; }
   .header-whatsapp { display: none; }
+  .header-contact-numbers { display: none; }
+  .mobile-contact-numbers { display: grid; margin: 16px; padding: 16px; border-radius: 12px; background: var(--light); color: var(--primary); }
   .hero { min-height: auto; }
   .hero-inner { grid-template-columns: 1fr; min-height: auto; padding: 44px 0 30px; }
+  .hero-logo-frame { width: min(78vw, 360px); margin-top: 30px; }
   .hero h1 { font-size: 40px; }
   .hero-copy p { font-size: 15px; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

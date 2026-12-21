@@ -1,7 +1,10 @@
 export const siteConfig = {
   brandName: 'NALAM Sprinkles',
-  phone: '',
-  whatsapp: '',
+  phoneNumbers: [
+    { display: '+91 82700 67835', href: 'tel:+918270067835' },
+    { display: '+91 82700 67834', href: 'tel:+918270067834' },
+  ],
+  whatsapp: '+918270067834',
   email: '',
   instagram: '',
   location: 'Tirunelveli, Tamil Nadu, India',
