@@ -29,10 +29,6 @@ export default function HomePage() {
               <Link className="button secondary" to="/contact">{t('hero.contact')}</Link>
             </div>
           </div>
-          <div className="hero-visual">
-            <div className="hero-halo" />
-            <img src="/images/banners/hero-fallback.svg" alt="Traditional food bowls and natural ingredients" />
-          </div>
         </div>
       </section>
       <section className="section" id="products">
@@ -55,7 +51,6 @@ export default function HomePage() {
       </section>
       <section className="section about-preview">
         <div className="container about-preview-grid">
-          <div className="about-preview-image"><img src="/images/banners/hero-fallback.svg" alt="NALAM Sprinkles traditional food" loading="lazy" /></div>
           <div><span className="eyebrow">{t('about.heading')}</span><h2>{t('about.p1')}</h2><p>{t('about.p2')}</p><Link className="button primary" to="/about">{t('common.readMore')}</Link></div>
         </div>
       </section>

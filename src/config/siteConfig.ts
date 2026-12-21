@@ -9,5 +9,5 @@ export const siteConfig = {
   fssaiNumber: '',
   deliveryZones: [] as string[],
   websiteUrl: '',
-  logo: '/images/logo/nalam-sprinkles-logo.png',
+  logo: '/images/logo/nalam-sprinkles.webp',
 }

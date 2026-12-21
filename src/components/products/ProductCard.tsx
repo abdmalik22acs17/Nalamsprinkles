@@ -14,14 +14,14 @@ export default function ProductCard({ product }: { product: Product }) {
   const whatsapp = getWhatsAppUrl(product.name[lang], lang, { productUrl: `${window.location.origin}/products/${product.slug}` })
   return (
     <article className="product-card">
-      <Link className="product-image-link" to={`/products/${product.slug}`} aria-label={product.name[lang]}>
-        <div className="product-image-wrap">
-          {product.badge && <span className="product-badge">{product.badge[lang]}</span>}
+      <div className="product-image-wrap">
+        <Link className="product-image-link" to={`/products/${product.slug}`} aria-label={product.name[lang]}>
           <ImageWithFallback src={product.image} alt={product.name[lang]} loading="lazy" />
-        </div>
-      </Link>
-      <FavouriteButton slug={product.slug} label={lang === 'ta' ? 'பிடித்தவை' : 'Favourite'} />
+        </Link>
+        <FavouriteButton slug={product.slug} label={lang === 'ta' ? 'பிடித்தவை' : 'Favourite'} />
+      </div>
       <div className="product-card-body">
+        {product.badge && <span className="product-badge">{product.badge[lang]}</span>}
         <span className="category-label">{product.category}</span>
         <Link to={`/products/${product.slug}`}><h3>{product.name[lang]}</h3></Link>
         <p>{product.description[lang]}</p>

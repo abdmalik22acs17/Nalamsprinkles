@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { siteConfig } from '../../config/siteConfig'
 import { categories } from '../../data/categories'
+import BrandLogo from './BrandLogo'
 
 export default function Footer() {
   const { t, i18n } = useTranslation()
@@ -13,7 +14,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Link to="/" className="footer-brand"><img src={siteConfig.logo} alt={siteConfig.brandName} /><span>{siteConfig.brandName}</span></Link>
+          <Link to="/" className="footer-brand" aria-label={siteConfig.brandName}><BrandLogo /></Link>
           <p>{t('footer.tamilTagline')}</p>
           <p>{t('footer.tagline')}</p>
         </div>

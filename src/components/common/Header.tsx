@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next'
 import { siteConfig } from '../../config/siteConfig'
 import LanguageSwitcher from './LanguageSwitcher'
 import { readStringList } from '../../utils/storage'
+import BrandLogo from './BrandLogo'
 
 export default function Header() {
   const [open, setOpen] = useState(false)
@@ -16,7 +17,7 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link className="brand-logo" to="/" aria-label={siteConfig.brandName}>
-          <img src={siteConfig.logo} alt={`${siteConfig.brandName} logo`} />
+          <BrandLogo />
         </Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
           <NavLink to="/" end className={linkClass}>{t('nav.home')}</NavLink>

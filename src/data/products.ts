@@ -23,7 +23,7 @@ export const products: Product[] = [
     ],
     bestFor: [{ ta: 'சாதம், இட்லி, தோசை', en: 'Rice, idli and dosa' }],
     variants: [],
-    image: '/images/products/curry-leaves-powder.webp',
+    image: '/images/products/branded/curry-leaves-powder.webp',
   },
   {
     slug: 'moringa-leaves-powder',
@@ -46,7 +46,7 @@ export const products: Product[] = [
     ],
     bestFor: [{ ta: 'சாதம், சூப், குழம்பு', en: 'Rice, soup and curry' }],
     variants: [],
-    image: '/images/products/moringa-leaves-powder.webp',
+    image: '/images/products/branded/moringa-leaves-powder.webp',
   },
   {
     slug: 'sesame-idli-powder',
@@ -70,7 +70,7 @@ export const products: Product[] = [
     allergy: { ta: 'எள்ளு ஒவ்வாமை உள்ளவர்கள் தவிர்க்கவும்.', en: 'People with sesame allergies should avoid this product.' },
     bestFor: [{ ta: 'இட்லி, தோசை, ஊத்தப்பம்', en: 'Idli, dosa and uthappam' }],
     variants: [],
-    image: '/images/products/sesame-idli-powder.webp',
+    image: '/images/products/branded/sesame-idli-powder.webp',
   },
   {
     slug: 'multigrain-health-mix',
@@ -95,7 +95,7 @@ export const products: Product[] = [
     ],
     bestFor: [{ ta: 'காலை உணவு, கஞ்சி', en: 'Breakfast and porridge' }],
     variants: [],
-    image: '/images/products/multigrain-health-mix.webp',
+    image: '/images/products/branded/multigrain-health-mix.webp',
   },
   {
     slug: 'abc-malt',
@@ -123,7 +123,7 @@ export const products: Product[] = [
     allergy: { ta: 'பாதாம், பிஸ்தா மற்றும் முந்திரி சேர்க்கப்பட்டுள்ளது. நட்ஸ் ஒவ்வாமை உள்ளவர்கள் தவிர்க்கவும்.', en: 'Contains almond, pistachio and cashew. People with nut allergies should avoid this product.' },
     bestFor: [{ ta: 'பாலுடன் தயாரிக்க', en: 'Prepare with milk' }],
     variants: [],
-    image: '/images/products/abc-malt.webp',
+    image: '/images/products/branded/abc-malt.webp',
   },
   {
     slug: 'ragi-malt',
@@ -145,7 +145,7 @@ export const products: Product[] = [
     allergy: { ta: 'பாதாம், பிஸ்தா மற்றும் முந்திரி சேர்க்கப்பட்டுள்ளது. நட்ஸ் ஒவ்வாமை உள்ளவர்கள் தவிர்க்கவும்.', en: 'Contains almond, pistachio and cashew. People with nut allergies should avoid this product.' },
     bestFor: [{ ta: 'பால், காலை மற்றும் மாலை நேர உணவு', en: 'Milk; morning and evening meals' }],
     variants: [],
-    image: '/images/products/ragi-malt.webp',
+    image: '/images/products/branded/ragi-malt.webp',
   },
   {
     slug: 'black-kavuni-rice-flour',
@@ -167,7 +167,7 @@ export const products: Product[] = [
     ],
     bestFor: [{ ta: 'கஞ்சி, பாயாசம், பாரம்பரிய இனிப்புகள்', en: 'Porridge, payasam and traditional sweets' }],
     variants: [],
-    image: '/images/products/black-kavuni-rice-flour.webp',
+    image: '/images/products/branded/black-kavuni-rice-flour.webp',
   },
   {
     slug: 'amla-powder',
@@ -190,7 +190,7 @@ export const products: Product[] = [
     allergy: { ta: 'ஒரு வயதிற்குட்பட்ட குழந்தைகளுக்குத் தேன் கொடுக்கக்கூடாது.', en: 'Do not give honey to children under one year of age.' },
     bestFor: [{ ta: 'பாரம்பரிய நெல்லிக்காய் பானம்', en: 'Traditional amla drink' }],
     variants: [],
-    image: '/images/products/amla-powder.webp',
+    image: '/images/products/branded/amla-powder.webp',
   },
   {
     slug: 'pure-nuts-mix',
@@ -216,7 +216,7 @@ export const products: Product[] = [
     allergy: { ta: 'நட்ஸ் ஒவ்வாமை உள்ளவர்கள் இந்தத் தயாரிப்பைத் தவிர்க்கவும்.', en: 'People with nut allergies should avoid this product.' },
     bestFor: [{ ta: 'பால், மில்க் ஷேக், பாயாசம்', en: 'Milk, milkshakes and payasam' }],
     variants: [],
-    image: '/images/products/pure-nuts-mix.webp',
+    image: '/images/products/branded/pure-nuts-mix.webp',
   },
   {
     slug: 'nendran-banana-powder',
@@ -242,7 +242,7 @@ export const products: Product[] = [
     },
     bestFor: [{ ta: 'குழந்தைகளுக்கான மென்மையான களி', en: 'Soft porridge for babies' }],
     variants: [],
-    image: '/images/products/nendran-banana-powder.webp',
+    image: '/images/products/branded/nendran-banana-powder.webp',
   },
   {
     slug: 'paddy-flour',
@@ -254,6 +254,6 @@ export const products: Product[] = [
     benefits: [],
     bestFor: [],
     variants: [],
-    image: '/images/products/paddy-flour.webp',
+    image: '/images/products/branded/paddy-flour.webp',
   },
 ]

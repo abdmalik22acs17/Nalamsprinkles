@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Helmet } from 'react-helmet-async'
-import { ArrowLeft, Check, Share2, TriangleAlert, Minus, Plus, Copy } from 'lucide-react'
+import { Check, Share2, TriangleAlert, Minus, Plus, Copy } from 'lucide-react'
 import { products } from '../data/products'
 import ImageWithFallback from '../components/common/ImageWithFallback'
 import ProductGrid from '../components/products/ProductGrid'
@@ -14,7 +14,6 @@ import { siteConfig } from '../config/siteConfig'
 
 export default function ProductDetailsPage() {
   const { slug } = useParams()
-  const navigate = useNavigate()
   const { t, i18n } = useTranslation()
   const lang = i18n.language.startsWith('en') ? 'en' : 'ta'
   const product = products.find((item) => item.slug === slug)
